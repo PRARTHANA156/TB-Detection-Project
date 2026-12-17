@@ -1,0 +1,47 @@
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# ZIP backups
+*.zip
+
+# Temporary files
+*.log
+.DS_Store
+
+# Environment variables
+.env
+
+# Generated outputs (uncomment if not required in GitHub)
+# outputs/
+
+# Large dataset files (review before uploading)
+
+
+# Large datasets
+dataset/
+
+# Generated outputs and checkpoints
+outputs/
+
+# Trained model files
+*.pth
+*.pt
+*.h5
+*.keras
+
+# Virtual environment
+venv/
